@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@alextech",
           testimonial: "The ready-made prompts changed how I manage my emails.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160244.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160244.jpg?_wi=1",
           imageAlt: "minimal tech background",
         },
         {
@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@jamiedev",
           testimonial: "Practical solutions that actually work for my daily tasks.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-computer-wooden-table-night-work-desk_169016-50706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-computer-wooden-table-night-work-desk_169016-50706.jpg?_wi=1",
           imageAlt: "minimal tech background",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@samAI",
           testimonial: "Found incredible AI tools I didn't know existed.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-robot-hand-show-three-fingers_107791-16438.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-robot-hand-show-three-fingers_107791-16438.jpg?_wi=1",
           imageAlt: "minimal tech background",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@taylorCodes",
           testimonial: "Khuroztek is my go-to for quick tech fixes.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/pencil-icon-front-side-white-background_187299-40187.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pencil-icon-front-side-white-background_187299-40187.jpg?_wi=1",
           imageAlt: "minimal tech background",
         },
         {
@@ -97,11 +97,11 @@ export default function LandingPage() {
           handle: "@morganBuilds",
           testimonial: "Streamlined my entire design workflow with their prompts.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technology-integrated-everyday-life_23-2151887052.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technology-integrated-everyday-life_23-2151887052.jpg?_wi=1",
           imageAlt: "minimal tech background",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160244.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160244.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -156,7 +156,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="About Khuroztek"
       description="We are a platform dedicated to practical technology. Our mission is to solve everyday problems with direct, easy-to-follow content and AI-driven efficiency. We simplify complexity so you can focus on productivity."
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-computer-wooden-table-night-work-desk_169016-50706.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-computer-wooden-table-night-work-desk_169016-50706.jpg?_wi=2"
     />
   </div>
 
@@ -173,7 +173,7 @@ export default function LandingPage() {
             "Hardware",
             "Maintenance",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-robot-hand-show-three-fingers_107791-16438.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-robot-hand-show-three-fingers_107791-16438.jpg?_wi=2",
         },
         {
           id: "s2",
@@ -181,7 +181,7 @@ export default function LandingPage() {
           tags: [
             "Security",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/pencil-icon-front-side-white-background_187299-40187.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pencil-icon-front-side-white-background_187299-40187.jpg?_wi=2",
         },
         {
           id: "s3",
@@ -189,7 +189,7 @@ export default function LandingPage() {
           tags: [
             "Utility",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/technology-integrated-everyday-life_23-2151887052.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technology-integrated-everyday-life_23-2151887052.jpg?_wi=2",
         },
       ]}
       title="Tech Solutions"
